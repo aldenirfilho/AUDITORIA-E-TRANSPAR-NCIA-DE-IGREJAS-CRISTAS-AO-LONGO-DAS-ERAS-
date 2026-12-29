@@ -20,7 +20,10 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0b0d10">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
-<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>:root{color-scheme:light}body{margin:0}img{max-width:100%}[hidden]{display:none!important}.vids{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));gap:1rem}
+.vid{background:var(--surface);border:1px solid var(--rule);padding:.8rem;display:flex;flex-direction:column;gap:.5rem;min-width:0}
+.vid iframe{width:100%;aspect-ratio:16/9;border:0;display:block}
+</style>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=JetBrains+Mono:wght@400;700&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap">
 <style>
 /* Layout: códice de coluna única (~68ch) com rubrica de fólio na margem esquerda; brasão no frontispício;
@@ -305,6 +308,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
       <a href="#anatomia">Anatomia</a>
       <a href="#vitimas">Vítimas</a>
       <a href="#casos">Casos</a>
+      <a href="#placar">Placar</a>
       <a href="#razao">Dinheiro</a>
       <a href="#patrimonio">Patrimônio</a>
       <a href="#irir">IRIR</a>
@@ -312,6 +316,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
       <a href="#denunciar">Denunciar</a>
       <a href="#prompt">Prompt</a>
       <a href="#pendencias">Pendências</a>
+      <a href="#videos">Vídeos</a>
       <a href="#fontes">Fontes</a>
     </nav>
   </div>
@@ -321,7 +326,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
 
   <section class="hero">
     <div class="hero-text">
-      <span class="label">🛡️ Códice de auditoria · situação dos casos verificada em 6 de outubro de 2026</span>
+      <span class="label">🛡️ Códice de auditoria · casos verificados em 6 de outubro · placar da oferta em 29 de dezembro de 2026</span>
       <h1>Auditoria Evangélica Brasil <span class="n360">360</span></h1>
       <p class="lead">Um painel sobre fraude financeira praticada com uso da fé no Brasil. Cada caso traz o estágio do processo, a natureza do valor citado, a versão da defesa e a fonte. A fé e os fiéis ficam fora da mira.</p>
       <dl class="facts">
@@ -426,7 +431,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
     <div class="folio-mark"><span class="folio-num">FÓLIO V</span><span class="label">Painel</span></div>
     <div class="folio-body">
       <h2>📜 Painel de casos documentados</h2>
-      <p>Situação conferida em 6 de outubro de 2026. Antes de citar qualquer caso fora desta página, reconfira no site do tribunal.</p>
+      <p>Situação conferida em 6 de outubro de 2026. Em 29 de dezembro reconferimos a condenação de Goiás e procuramos de novo o resultado do recurso, sem localizar. Antes de citar qualquer caso fora desta página, reconfira no site do tribunal.</p>
       <div class="chips" role="group" aria-label="Filtrar por selo">
         <button class="chip" type="button" data-f="all" aria-pressed="true">Todos · 3</button>
         <button class="chip" type="button" data-f="e5" aria-pressed="false">E5 · 1</button>
@@ -507,8 +512,32 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
     </div>
   </section>
 
+  <section class="folio" id="placar">
+    <div class="folio-mark"><span class="folio-num">FÓLIO VI</span><span class="label">Oferta</span></div>
+    <div class="folio-body">
+      <h2>⚖️ Placar da oferta: quando a doação vai parar no tribunal</h2>
+      <p>Estas são quatro decisões cíveis sobre doações à Igreja Universal, publicadas pela imprensa entre dezembro de 2025 e agosto de 2026. Três favoreceram fiéis e uma favoreceu a igreja. Não são processos criminais, e os nomes dos doadores ficaram de fora.</p>
+      <div class="scroll" tabindex="0" role="region" aria-label="Tabela de decisões sobre doações">
+        <table class="ledger">
+          <thead><tr><th scope="col">Tribunal e data</th><th scope="col">Decisão a favor de</th><th scope="col">O que ficou decidido</th><th scope="col">Dano moral</th><th scope="col">Fonte</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">STF, plenário<span class="q">15/06/2026, unânime</span></th><td>Fiel</td><td>Mantida a decisão do TJ-SP: devolver as doações (mais de R$ 500 mil) e um carro.</td><td><span class="v">R$ 50 mil</span><span class="q">por dano moral</span></td><td><a href="https://www.cartacapital.com.br/justica/por-unanimidade-stf-mantem-decisao-que-anula-doacao-de-dinheiro-e-carro-a-universal/" target="_blank" rel="noopener noreferrer">CartaCapital</a></td></tr>
+            <tr><th scope="row">STJ, decisão do relator<span class="q">25/06/2026</span></th><td>Fiel</td><td>Mantida a decisão do TJ-SP, que reconheceu coação: devolver <strong>R$ 204,5 mil</strong> doados em 2017 e 2018.</td><td><span class="nil">Não informado</span></td><td><a href="https://www.metropoles.com/colunas/grande-angular/stj-nega-recurso-e-universal-tera-de-devolver-r-204-mil-a-fiel" target="_blank" rel="noopener noreferrer">Metrópoles</a></td></tr>
+            <tr><th scope="row">STF, plenário<span class="q">05/08/2026, unânime</span></th><td>Fiel</td><td>Mantida a decisão do TJ-MG: devolver <strong>R$ 229,1 mil</strong>. O STF não reexaminou os fatos.</td><td><span class="v">R$ 12 mil</span><span class="q">por dano moral</span></td><td><a href="https://www.cartacapital.com.br/justica/por-unanimidade-stf-nega-recurso-da-universal-e-anula-doacao-de-fiel/" target="_blank" rel="noopener noreferrer">CartaCapital</a></td></tr>
+            <tr><th scope="row">STJ, 3ª Turma<span class="q">09/12/2025, 4 a 1 · REsp 2.216.962</span></th><td><strong>Igreja</strong></td><td>Válido o dízimo de <strong>R$ 101 mil</strong>, vindo de prêmio de loteria. O valor fica com a igreja.</td><td><span class="nil">Não se aplica</span></td><td><a href="https://www.lex.com.br/terceira-turma-considera-valido-dizimo-de-mais-de-r-100-mil-dado-a-igreja-universal-por-meio-de-cheque/" target="_blank" rel="noopener noreferrer">Lex</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <ul class="rules">
+        <li><h3>O que a igreja sustenta</h3><p>Que as doações foram atos voluntários, protegidos pela liberdade religiosa, e que o Judiciário não deve interferir na pregação nem na liturgia.</p></li>
+        <li><h3>O que as decisões mostram</h3><p>Doar é um direito, e o dízimo pode ser válido, como no caso da loteria. O tribunal manda devolver quando reconhece, naquele caso, que a vontade do doador foi viciada.</p></li>
+      </ul>
+      <p class="note">Quatro casos não são estatística. Não localizamos a certidão de trânsito em julgado, por isso não chamamos nenhuma decisão de definitiva. Conferido em 29 de dezembro de 2026.</p>
+    </div>
+  </section>
+
   <section class="folio" id="razao">
-    <div class="folio-mark"><span class="folio-num">FÓLIO VI</span><span class="label">Dinheiro</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO VII</span><span class="label">Dinheiro</span></div>
     <div class="folio-body">
       <h2>💰 Livro-razão: cada valor na sua coluna</h2>
       <p>O mesmo caso pode ter números em mais de uma coluna. Eles medem coisas diferentes e não se somam.</p>
@@ -537,7 +566,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
   </section>
 
   <section class="folio" id="patrimonio">
-    <div class="folio-mark"><span class="folio-num">FÓLIO VII</span><span class="label">Escala</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO VIII</span><span class="label">Escala</span></div>
     <div class="folio-body">
       <h2>🏛️ Patrimônio privado × orçamento público</h2>
       <p><strong>Patrimônio alto não é indício de crime.</strong> Este fólio mede escala: põe as estimativas de fortuna de líderes evangélicos ao lado do que Sobral, cidade cearense de 219 mil habitantes, gastou em um ano com saúde, educação e segurança.</p>
@@ -585,7 +614,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
   </section>
 
   <section class="folio" id="irir">
-    <div class="folio-mark"><span class="folio-num">FÓLIO VIII</span><span class="label">Índice</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO IX</span><span class="label">Índice</span></div>
     <div class="folio-body">
       <h2>🧮 IRIR: índice de risco documental</h2>
       <p>O IRIR vai de 0 a 100 e ordena casos pelo que os documentos mostram. Caso abaixo de E3 não recebe nota. Magnitude comprovada só pontua com selo E5. Os valores carregados abaixo são um <strong>exemplo fictício</strong>.</p>
@@ -619,7 +648,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
   </section>
 
   <section class="folio" id="impacto">
-    <div class="folio-mark"><span class="folio-num">FÓLIO IX</span><span class="label">Reparação</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO X</span><span class="label">Reparação</span></div>
     <div class="folio-body">
       <h2>🌱 O que o dinheiro recuperado poderia financiar</h2>
       <p>A ordem é fixa: primeiro a restituição às vítimas, depois o ressarcimento ao erário e o cumprimento das decisões. Só o que sobrar pode ir, por escolha da instituição, para projetos sociais. O simulador reparte um valor pelo modelo do projeto.</p>
@@ -638,7 +667,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
   </section>
 
   <section class="folio" id="denunciar">
-    <div class="folio-mark"><span class="folio-num">FÓLIO X</span><span class="label">Ação</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO XI</span><span class="label">Ação</span></div>
     <div class="folio-body">
       <h2>📣 Onde denunciar</h2>
       <p>Guarde mensagens, áudios, comprovantes e nomes de contas antes de qualquer conversa com quem pediu o dinheiro.</p>
@@ -654,7 +683,7 @@ textarea.copy{width:100%;min-height:17rem;font-family:var(--font-data);font-size
   </section>
 
   <section class="folio" id="prompt">
-    <div class="folio-mark"><span class="folio-num">FÓLIO XI</span><span class="label">Ferramentas</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO XII</span><span class="label">Ferramentas</span></div>
     <div class="folio-body">
       <h2>🧠 Prompt-mestre e carta à instituição</h2>
       <p>O prompt transforma qualquer assistente de IA em auditor com as regras desta página. A carta pede manifestação formal sem acusar.</p>
@@ -755,7 +784,7 @@ Projeto Auditoria Evangélica Brasil 360
   </section>
 
   <section class="folio" id="pendencias">
-    <div class="folio-mark"><span class="folio-num">FÓLIO XII</span><span class="label">Limites</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO XIII</span><span class="label">Limites</span></div>
     <div class="folio-body">
       <h2>🚧 O que esta verificação não fechou</h2>
       <ul class="pend">
@@ -769,8 +798,20 @@ Projeto Auditoria Evangélica Brasil 360
     </div>
   </section>
 
+  <section class="folio" id="videos">
+    <div class="folio-mark"><span class="folio-num">FÓLIO XIV</span><span class="label">Vídeos</span></div>
+    <div class="folio-body">
+      <h2>🎬 O perito sem bolso</h2>
+      <p>PROXY, personagem digital, apresenta a série “O Pregão da Fé”. Ele foi desenhado sem bolso, o que simplificou muito a sua declaração de bens. O trailer está em português e em inglês, com legendas e narração por inteligência artificial.</p>
+      <div class="vids">
+    <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/gDUfKqBZ3LU" title="O Pregão da Fé, trailer em português" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a href="https://www.youtube.com/watch?v=gDUfKqBZ3LU">▶ Trailer em português</a></div>
+    <div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/D5639j1efII" title="The Faith Exchange, trailer em inglês" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><a href="https://www.youtube.com/watch?v=D5639j1efII">▶ Trailer em inglês (The Faith Exchange)</a></div>
+      </div>
+    </div>
+  </section>
+
   <section class="folio" id="fontes">
-    <div class="folio-mark"><span class="folio-num">FÓLIO XIII</span><span class="label">Fontes</span></div>
+    <div class="folio-mark"><span class="folio-num">FÓLIO XV</span><span class="label">Fontes</span></div>
     <div class="folio-body">
       <h2>📚 Fontes gerais</h2>
       <ul class="sources">
@@ -793,7 +834,7 @@ Projeto Auditoria Evangélica Brasil 360
         <p>⚖️ Esta página reúne informação pública com finalidade de transparência e educação. Não substitui decisão judicial nem orientação de advogado. Toda pessoa citada é presumida inocente até decisão definitiva.</p>
         <p>✍️ Direito de resposta e correção: erro apontado com documento é corrigido com data de alteração. Envie pelas <a href="https://github.com/aldenirfilho/AUDITORIA-E-TRANSPAR-NCIA-DE-IGREJAS-CRISTAS-AO-LONGO-DAS-ERAS-/issues" target="_blank" rel="noopener noreferrer">issues do repositório</a> ou veja o <a href="../metodo.html#pacto">pacto editorial</a>.</p>
         <p>🛡️ Parte do Projeto 360X: <a href="../">Transparência 360X · Igrejas</a> · <a href="https://aldenirfilho.github.io/aldenirmed89/ecossistema/" target="_blank" rel="noopener noreferrer">Ecossistema 360X</a>.</p>
-        <p>🕯️ Situação dos casos verificada em 6 de outubro de 2026 · publicado em 22 de outubro de 2026 · corrigido em 29 de dezembro de 2026.</p>
+        <p>🕯️ Situação dos casos verificada em 6 de outubro de 2026 · publicado em 22 de outubro de 2026 · corrigido e ampliado em 29 de dezembro de 2026.</p>
       </div>
     </div>
   </section>
@@ -811,7 +852,7 @@ Projeto Auditoria Evangélica Brasil 360
     fv.dataset.n = n >= 2 ? '2' : String(n);
     fv.textContent = n === 0 ? 'Nenhum sinal marcado.'
       : n === 1 ? '1 sinal: pare e peça uma segunda opinião a alguém de fora do grupo antes de transferir qualquer valor.'
-      : n + ' sinais: não transfira nada. Guarde mensagens e comprovantes e procure um dos canais do Fólio X.';
+      : n + ' sinais: não transfira nada. Guarde mensagens e comprovantes e procure um dos canais do Fólio XI.';
   }
   flags.addEventListener('change', flagUpdate);
   flagUpdate();
